@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Коммерческое предложение — построение маркетинговой системы</title>
+<style>
+:root{
+  --bg:#f5f6f8;
+  --card:#ffffff;
+  --text:#17191d;
+  --muted:#6f7682;
+  --line:#e5e8ed;
+  --accent:#111827;
+  --soft:#eef1f5;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.55;
+}
+.wrapper{
+  max-width:1180px;
+  margin:0 auto;
+  padding:48px 24px 72px;
+}
+.hero{
+  background:linear-gradient(135deg,#101318 0%,#232833 100%);
+  color:white;
+  border-radius:28px;
+  padding:56px;
+  margin-bottom:28px;
+  box-shadow:0 18px 50px rgba(15,23,42,.14);
+}
+.eyebrow{
+  display:inline-block;
+  padding:8px 12px;
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;
+  font-size:13px;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  color:#d8dde8;
+  margin-bottom:22px;
+}
+h1{
+  font-size:52px;
+  line-height:1.05;
+  margin:0 0 20px;
+  max-width:900px;
+}
+.hero p{
+  max-width:840px;
+  font-size:19px;
+  color:#d3d7df;
+  margin:0;
+}
+.intro{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:30px 32px;
+  margin-bottom:28px;
+}
+.intro strong{font-weight:700}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:24px;
+  padding:28px;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 10px 28px rgba(15,23,42,.05);
+}
+.card.featured{
+  border:2px solid #1f2937;
+  transform:translateY(-4px);
+}
+.tag{
+  font-size:12px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+.card h2{
+  font-size:27px;
+  line-height:1.15;
+  margin:0 0 14px;
+}
+.price{
+  font-size:34px;
+  font-weight:800;
+  margin:4px 0 4px;
+}
+.term{
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:18px;
+}
+.card p.desc{
+  color:#4f5662;
+  margin:0 0 16px;
+}
+ul{
+  padding-left:20px;
+  margin:8px 0 20px;
+}
+li{margin:8px 0}
+.result{
+  margin-top:auto;
+  padding:16px;
+  background:var(--soft);
+  border-radius:16px;
+  font-size:14px;
+}
+.support{
+  margin-top:14px;
+  font-size:14px;
+  color:#374151;
+  padding-top:14px;
+  border-top:1px solid var(--line);
+}
+.flow{
+  margin:28px 0;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:30px 32px;
+}
+.flow h3{
+  margin:0 0 18px;
+  font-size:24px;
+}
+.flowline{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+  font-weight:700;
+}
+.flowline span{
+  background:var(--soft);
+  padding:10px 14px;
+  border-radius:12px;
+}
+.arrow{color:#9ca3af}
+.footer{
+  margin-top:28px;
+  background:#111827;
+  color:white;
+  border-radius:22px;
+  padding:30px 32px;
+}
+.footer h3{margin:0 0 10px;font-size:24px}
+.footer p{margin:0;color:#d1d5db}
+.note{
+  margin-top:16px;
+  font-size:13px;
+  color:#9ca3af;
+}
+@media(max-width:900px){
+  .grid{grid-template-columns:1fr}
+  .card.featured{transform:none}
+  h1{font-size:40px}
+  .hero{padding:38px 28px}
+}
+@media print{
+  body{background:white}
+  .wrapper{max-width:none;padding:0}
+  .hero,.intro,.card,.flow,.footer{box-shadow:none}
+  .card{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+  <section class="hero">
+    <div class="eyebrow">Коммерческое предложение</div>
+    <h1>Построение внутренней маркетинговой системы компании</h1>
+    <p>От проектирования структуры и KPI до запуска отдела маркетинга и интеграции с продажами. Цель — создать внутри компании управляемую коммерческую систему, которая масштабируется, сохраняет экспертизу внутри бизнеса и не зависит от одного сотрудника или внешнего агентства.</p>
+  </section>
+
+  <section class="intro">
+    <strong>По итогам разговора видим, что задача компании значительно шире, чем просто найм одного маркетолога.</strong>
+    Необходимо выстроить полноценную внутреннюю маркетинговую функцию: определить структуру, собрать команду, настроить процессы, KPI, аналитику и при необходимости связать маркетинг с продажами.
+  </section>
+
+  <section class="grid">
+
+    <article class="card">
+      <div class="tag">Вариант 01</div>
+      <h2>Проектирование маркетинговой системы</h2>
+      <div class="price">1 500 000 ₸</div>
+      <div class="term">Срок: 4–6 недель + 1 месяц сопровождения</div>
+      <p class="desc">Для компании, которая хочет получить готовую архитектуру маркетинга, понятную систему управления и базу для дальнейшего самостоятельного внедрения.</p>
+      <ul>
+        <li>Диагностика текущего маркетинга, B2B и B2C направлений</li>
+        <li>Анализ подрядчиков и действующих процессов</li>
+        <li>Маркетинговые цели и приоритеты</li>
+        <li>Структура отдела и роли</li>
+        <li>Должностные инструкции и зоны ответственности</li>
+        <li>KPI и система отчётности</li>
+        <li>Регламенты и взаимодействие с продажами</li>
+        <li>Требования к сотрудникам и подрядчикам</li>
+        <li>Дорожная карта на 6–12 месяцев</li>
+        <li>Единый Marketing Playbook</li>
+      </ul>
+      <div class="result"><strong>Результат:</strong> готовая воспроизводимая система, по которой можно нанимать, вводить в работу и контролировать маркетинговую команду.</div>
+      <div class="support"><strong>Включено:</strong> 1 месяц стабилизационного сопровождения после передачи системы.</div>
+    </article>
+
+    <article class="card featured">
+      <div class="tag">Вариант 02 · Оптимальный</div>
+      <h2>Отдел маркетинга под ключ</h2>
+      <div class="price">2 200 000 ₸</div>
+      <div class="term">Срок: 2–3 месяца + 1 месяц сопровождения</div>
+      <p class="desc">Для компании, которая хочет не только спроектировать систему, но и получить собранный и запущенный внутренний отдел маркетинга.</p>
+      <ul>
+        <li>Всё из первого варианта</li>
+        <li>Определение оптимального состава команды</li>
+        <li>Решение: штат / аутсорс / подрядчики</li>
+        <li>Профили вакансий и требования к кандидатам</li>
+        <li>Участие в подборе и собеседованиях</li>
+        <li>Помощь с выбором сотрудников и подрядчиков</li>
+        <li>Onboarding команды</li>
+        <li>Внедрение KPI, планёрок и отчётности</li>
+        <li>Запуск маркетингового плана</li>
+        <li>Настройка взаимодействия с руководством</li>
+        <li>Сопровождение первых рабочих циклов</li>
+      </ul>
+      <div class="result"><strong>Результат:</strong> работающий внутренний отдел маркетинга с командой, процессами, регламентами и системой управления.</div>
+      <div class="support"><strong>Включено:</strong> 1 месяц стабилизационного сопровождения после запуска отдела.</div>
+    </article>
+
+    <article class="card">
+      <div class="tag">Вариант 03</div>
+      <h2>Коммерческая система под ключ</h2>
+      <div class="price">3 600 000 ₸</div>
+      <div class="term">Срок: 3–4 месяца + 1 месяц сопровождения</div>
+      <p class="desc">Для компании, которая хочет объединить маркетинг и продажи в единую управляемую коммерческую систему, ориентированную на рост выручки.</p>
+      <ul>
+        <li>Всё из второго варианта</li>
+        <li>Аудит отдела продаж и CRM</li>
+        <li>Анализ этапов воронки и конверсий</li>
+        <li>Проверка качества обработки лидов</li>
+        <li>Анализ причин потерь</li>
+        <li>Настройка квалификации лидов</li>
+        <li>Регламент передачи лидов в продажи</li>
+        <li>KPI отдела продаж и маркетинга</li>
+        <li>Корректировка ролей и зон ответственности</li>
+        <li>Единая аналитика от источника до выручки</li>
+        <li>Управленческие встречи и контроль показателей</li>
+      </ul>
+      <div class="result"><strong>Результат:</strong> единая система привлечения и обработки клиентов, где маркетинг и продажи работают через общие процессы, KPI и аналитику.</div>
+      <div class="support"><strong>Включено:</strong> 1 месяц стабилизационного сопровождения после запуска системы.</div>
+    </article>
+
+  </section>
+
+  <section class="flow">
+    <h3>Логика коммерческой системы</h3>
+    <div class="flowline">
+      <span>Маркетинг</span><div class="arrow">→</div>
+      <span>Лид</span><div class="arrow">→</div>
+      <span>CRM</span><div class="arrow">→</div>
+      <span>Обработка</span><div class="arrow">→</div>
+      <span>Продажа</span><div class="arrow">→</div>
+      <span>Выручка</span><div class="arrow">→</div>
+      <span>Аналитика</span>
+    </div>
+  </section>
+
+  <section class="footer">
+    <h3>После завершения проекта</h3>
+    <p>При необходимости можно продолжить работу в формате ежемесячного сопровождения: контроль команды, KPI, планирование, взаимодействие с руководством, корректировка стратегии и дальнейшее развитие системы.</p>
+    <p class="note">Также возможен поэтапный формат: начать с проектирования системы, затем перейти к внедрению и далее — к интеграции маркетинга и продаж.</p>
+  </section>
+
+</div>
+</body>
+</html>
